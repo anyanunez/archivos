@@ -1,0 +1,3 @@
+Nombre:anya
+Edad:18
+Carera:todo
